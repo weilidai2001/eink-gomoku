@@ -1,0 +1,12 @@
+{
+  "name": "eink-gomoku",
+  "private": true,
+  "type": "module",
+  "description": "Gomoku (five in a row) for black-and-white e-ink tablets: two players on one device, two devices online, or ten computer levels.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "calibrate": "node tools/calibrate.mjs",
+    "start": "python3 -m http.server 8644"
+  },
+  "license": "MIT"
+}
