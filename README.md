@@ -35,7 +35,8 @@ your wins; after two wins in a row (or three in all) the next level is suggested
 losses in a row an easier one is offered. Undo takes back your stone and the computer's reply.
 
 **Helpers** (Menu, on by default): a double ring where you can make five, a dashed ring where the
-other side can, and (optionally) thin rings at the ends of an open three. **Hint** rings a good
+other side can, and (optionally) small double rings where you can make an open four and thin
+rings at the ends of the other side's open three. **Hint** rings a good
 point, using the full-strength engine. **Replay** takes the last stone off for a moment and puts it
 back, so a move is easy to spot on e-ink.
 

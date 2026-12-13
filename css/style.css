@@ -260,6 +260,7 @@ button:focus-visible {
 .pt.danger::before,
 .pt.chance::before,
 .pt.three::before,
+.pt.chance4::before,
 .pt.ghost::before {
   content: '';
   position: absolute;
@@ -307,6 +308,15 @@ button:focus-visible {
   width: 56%;
   height: 56%;
   border: 2px dashed #000;
+}
+
+/* You can make an open four here: a small double ring. */
+.pt.chance4::before {
+  top: 20%;
+  left: 20%;
+  width: 60%;
+  height: 60%;
+  border: 5px double #000;
 }
 
 /* A stone waiting for its confirming tap. */

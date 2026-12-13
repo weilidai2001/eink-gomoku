@@ -233,6 +233,11 @@ function helperMarks(b) {
     for (const i of theirs.five) marks.set(i, 'danger');
     return { marks, text: `Watch out! ${them} can make five. Block the dashed ring.`, alert: true };
   }
+  // An open four of your own wins before their open three can, so it comes first.
+  if (settings.helpers === 'three' && mine.win4.length) {
+    for (const i of mine.win4) marks.set(i, 'chance4');
+    return { marks, text: `${who} can make an open four and win! Look for the small double rings.`, alert: false };
+  }
   if (settings.helpers === 'three' && theirs.win4.length) {
     for (const i of theirs.win4) marks.set(i, 'three');
     return { marks, text: `${them} has an open three. Block one end (the thin rings).`, alert: false };

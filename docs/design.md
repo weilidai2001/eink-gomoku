@@ -19,7 +19,7 @@ then.
   when its stone or mark does, so a move repaints two or three small areas.
 - **Marks that survive e-ink**: the last stone gets a small square of the other colour; empty
   points get rings of different styles (double: you can make five; heavy dashed: they can; thin
-  dashed: the ends of their open three; heavy solid with a dot: the hint; a dashed or hatched
+  dashed: the ends of their open three; small double: your open four; heavy solid with a dot: the hint; a dashed or hatched
   stone: waiting for its second tap). No colour, no animation.
 - **The side to play** is shown by a doubled frame and a black chip saying "your turn". Inverting
   the whole bar, as E-ink Chess does, made a black stone on a black bar read as a white one.
